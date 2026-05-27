@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+/jspm_packages/
+lib-cov/
+coverage/
+.nyc_output/
+
+# Logs y bases de datos locales
+*.log
+*.sqlite
+
+# OS y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
